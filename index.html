@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Zaina Bounouh – Portfolio</title>
+<meta name="claude:search" content="Portfolio personnel de Zaina Bounouh, étudiante en développement digital Web Full Stack à l’OFPPT (Safi, Maroc). La page présente son profil, ses compétences (React, PHP, MySQL), ses projets GitHub, sa formation et ses coordonnées. Style sobre et épuré, en français. Autres noms : CV en ligne, site de développeuse web.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#faf9f7;--surface:#fff;--text:#1f2328;--muted:#5f6670;--line:#e4e1db;--accent:#7a4dd8;--accent-soft:#efe8fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14151a;--surface:#1c1e25;--text:#ecedf0;--muted:#a0a5b0;--line:#2d303a;--accent:#b79cf5;--accent-soft:#2a2340}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14151a;--surface:#1c1e25;--text:#ecedf0;--muted:#a0a5b0;--line:#2d303a;--accent:#b79cf5;--accent-soft:#2a2340}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;height:58px;gap:12px}
+nav b{letter-spacing:.04em}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted);overflow-x:auto}
+nav ul a:hover{color:var(--accent)}
+.hero{padding:84px 0 64px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:13px;padding:5px 12px;border-radius:99px;letter-spacing:.04em}
+h1{font-size:clamp(38px,8vw,64px);line-height:1.08;margin:18px 0 12px;font-weight:600;letter-spacing:-.02em}
+.hero p{max-width:600px;color:var(--muted);font-size:18px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--bg)}
+.btn:hover{opacity:.85}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 26px;font-weight:600}
+.about{display:grid;gap:26px;grid-template-columns:1.4fr 1fr}
+.about p{margin:0 0 14px}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;font-size:15px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts span{color:var(--muted)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card h3{margin:0;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.lang{font-size:12px;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:99px;align-self:flex-start}
+.more{font-size:14px;color:var(--accent);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);background:var(--surface);padding:6px 14px;border-radius:99px;font-size:14px}
+.skill{margin-bottom:20px}
+.skill h3{font-size:15px;margin:0 0 10px;color:var(--muted);font-weight:600}
+.edu{border-left:2px solid var(--accent);padding:2px 0 2px 18px;margin-bottom:22px}
+.edu small{color:var(--muted)}
+.edu b{display:block}
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 24px}
+footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:700px){.about{grid-template-columns:1fr}.hero{padding-top:56px}nav ul{gap:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<b>ZB</b>
+<ul><li><a href="#apropos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#projets">Projets</a></li><li><a href="#formation">Formation</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+<span class="tag">Web Full Stack · À la recherche d’un stage</span>
+<h1>Zaina Bounouh</h1>
+<p>Étudiante en développement digital à l’OFPPT. Je conçois des interfaces avec React et des applications back-end avec PHP et MySQL.</p>
+<div class="btns"><a class="btn p" href="#projets">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div>
+</div>
+
+<section id="apropos">
+<h2>À propos</h2>
+<div class="about">
+<div>
+<p>Je suis en deuxième année de Développement Digital, option Web Full Stack. J’ai des bases solides en développement web, en programmation et en gestion de bases de données.</p>
+<p>Motivée, curieuse et sérieuse, je cherche un stage pour mettre mes connaissances en pratique, participer à des projets concrets et progresser au sein d’une équipe.</p>
+</div>
+<div class="facts">
+<div><span>Lieu</span><b>Safi, Maroc</b></div>
+<div><span>Formation</span><b>OFPPT, 2025–2027</b></div>
+<div><span>Option</span><b>Web Full Stack</b></div>
+<div><span>Recherche</span><b>Stage</b></div>
+</div>
+</div>
+</section>
+
+<section id="competences">
+<h2>Compétences</h2>
+<div class="skill"><h3>Front-end</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></div>
+<div class="skill"><h3>Back-end</h3><div class="chips"><span>PHP</span><span>Laravel (notions)</span></div></div>
+<div class="skill"><h3>Bases de données</h3><div class="chips"><span>SQL</span><span>MySQL</span><span>MariaDB</span></div></div>
+<div class="skill"><h3>API</h3><div class="chips"><span>REST (notions)</span><span>Fetch</span><span>Axios</span><span>CRUD</span></div></div>
+<div class="skill"><h3>Outils</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+<div class="skill"><h3>Tests et qualité</h3><div class="chips"><span>PHPUnit (notions)</span><span>SonarCloud</span><span>GitLab CI/CD</span></div></div>
+</section>
+
+<section id="projets">
+<h2>Projets</h2>
+<div class="grid">
+<a class="card" href="https://github.com/zainabounouh/react-login-registration" target="_blank" rel="noopener">
+<span class="lang">JavaScript · React</span><h3>react-login-registration</h3>
+<p>Application React avec formulaires d’inscription et de connexion, validation des champs et navigation entre pages.</p><span class="more">Voir sur GitHub →</span></a>
+<a class="card" href="https://github.com/zainabounouh/react-user-management" target="_blank" rel="noopener">
+<span class="lang">JavaScript · React</span><h3>react-user-management</h3>
+<p>Gestion d’utilisateurs en React : récupération de données depuis une API et opérations CRUD.</p><span class="more">Voir sur GitHub →</span></a>
+<a class="card" href="https://github.com/zainabounouh/tp-sonar" target="_blank" rel="noopener">
+<span class="lang">PHP</span><h3>tp-sonar</h3>
+<p>Projet PHP analysé avec SonarCloud pour suivre la qualité du code, dans le cadre d’une initiation DevOps.</p><span class="more">Voir sur GitHub →</span></a>
+<a class="card" href="https://github.com/zainabounouh/tp-sonar2" target="_blank" rel="noopener">
+<span class="lang">PHP</span><h3>tp-sonar2</h3>
+<p>Suite du TP qualité : PHP, tests PHPUnit et analyse SonarCloud.</p><span class="more">Voir sur GitHub →</span></a>
+<a class="card" href="https://github.com/zainabounouh/tp-git" target="_blank" rel="noopener">
+<span class="lang">HTML</span><h3>tp-git</h3>
+<p>Travaux pratiques sur Git et GitHub : versionnement et gestion d’un dépôt.</p><span class="more">Voir sur GitHub →</span></a>
+</div>
+</section>
+
+<section id="formation">
+<h2>Formation</h2>
+<div class="edu"><small>2025 – 2027</small><b>OFPPT – Technicien Spécialisé en Développement Digital</b>Option Web Full Stack (en cours)</div>
+<div class="edu"><small>2022</small><b>Baccalauréat</b>Sciences expérimentales, option Sciences physiques</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Je cherche un stage en développement web. N’hésitez pas à m’écrire.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="mailto:zainabounouh9@gmail.com">zainabounouh9@gmail.com</a>
+<a class="btn" href="https://github.com/zainabounouh" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Zaina Bounouh · Safi, Maroc</footer>
+</body>
+</html>
